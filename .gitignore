@@ -1,0 +1,29 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Tests / couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Captures générées localement
+outputs/*.png
+!outputs/.gitkeep
+
+# Éditeurs / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
