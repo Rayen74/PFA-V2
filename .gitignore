@@ -2,6 +2,7 @@
 .venv/
 venv/
 env/
+.venv-omniparser/
 
 # Cache Python
 __pycache__/
@@ -20,6 +21,7 @@ htmlcov/
 # Captures générées localement
 outputs/*.png
 !outputs/.gitkeep
+outputs/
 
 # Éditeurs / OS
 .vscode/

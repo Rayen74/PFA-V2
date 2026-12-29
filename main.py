@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+import time
 from pathlib import Path
 
 # Permet l'exécution directe via `python main.py` sans installation en mode editable.
@@ -81,6 +82,9 @@ def main() -> int:
 
         if args.list_monitors:
             return 0
+
+        print("Capture dans 2 secondes...")
+        time.sleep(2)
 
         output_dir: Path = args.output_dir
         any_explicit_action = (
